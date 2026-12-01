@@ -1,141 +1,61 @@
-# 👋 Olá, eu sou Higor Padilha
+# Higor Padilha
 
-**💻 Backend Developer | Cloud Engineer | DevOps Enthusiast**
+**Backend, Data Engineering & Applied AI** · Matão, SP — Brazil
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/higor-padilha-41aaa4236/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-
-  <a href="mailto:higorvitorpadilha@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-
-  <a href="https://github.com/higorvitorpadilha" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/higor-padilha-41aaa4236)
+[![Email](https://img.shields.io/badge/Email-higorvitorpadilha%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:higorvitorpadilha@gmail.com)
 
 ---
 
-## 🚀 Sobre mim
+### Engineering Focus
 
-Desenvolvedor focado em construir projetos reais e funcionais, atuando com backend, automação, cloud e DevOps.
-
-Tenho experiência prática com:
-- APIs REST
-- Docker
-- CI/CD
-- AWS
-- Azure
-- JavaScript
-- C#
-- React
-- Automação com Python
-- Integração de sistemas
-
-Também utilizo IA no desenvolvimento para aumentar produtividade, acelerar soluções e otimizar processos.
-
-📍 Brasil  
-🎯 Buscando oportunidade como Desenvolvedor Backend ou DevOps Júnior
+- **Backend Architecture:** Designing clean, layered REST APIs with predictable contracts, validation, and automated integration tests.
+- **Data Engineering & ETL:** Building resilient ingestion, transformation, and analytics pipelines backed by relational databases and Lakehouse workflows.
+- **Cloud, Containers & CI/CD:** Containerizing services with Docker and automating build/deploy workflows on AWS and Azure via GitHub Actions.
+- **Applied GenAI:** Integrating LLMs and Retrieval-Augmented Generation (RAG) patterns into developer and business workflows.
 
 ---
 
-## 💡 Stack Técnico
+### Core Stack
 
-### 💻 Linguagens & Frameworks
+**Languages & Frameworks**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="45" height="45"/>
-</p>
-
----
-
-### ⚙️ Backend & DevOps
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="45" height="45"/>
-</p>
-
-**Ferramentas:**  
-GitHub Actions • CI/CD • AWS ECS • AWS ECR • REST APIs • Docker • Automação
+**Data, Cloud & DevOps**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks_(Spark%2FLakehouse)-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions_(CI%2FCD)-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![GenAI / LLMs / RAG](https://img.shields.io/badge/GenAI_%7C_LLMs_%7C_RAG-412991?style=flat-square&logo=openai&logoColor=white)
 
 ---
 
-## 📌 Projetos em Destaque
+### Featured Projects
 
-### 🔹 Baldan System
-Sistema para centralizar dados e melhorar organização de informações utilizando React e AWS.
-
-🔗 Projeto:  
-https://github.com/higorvitorpadilha
-
----
-
-### 🔹 Projeto CI/CD com AWS ECS
-Pipeline automatizada utilizando GitHub Actions, Docker e AWS ECS seguindo práticas modernas de DevOps.
-
-🔗 Repositório:  
-https://github.com/higorvitorpadilha/Projeto-CI-CD
+| Project | Architectural Summary | Stack |
+| :--- | :--- | :--- |
+| [**Projeto-CI-CD**](https://github.com/higorvitorpadilha/Projeto-CI-CD) | Automated container build and zero-downtime deployment pipeline to AWS ECS/ECR with backend services and React frontend. | `GitHub Actions`, `Docker`, `AWS ECS/ECR`, `Node.js`, `React` |
+| [**Dashoboard-Docker**](https://github.com/higorvitorpadilha/Dashoboard-Docker) | Containerized observability and service monitoring stack integrating Python metrics endpoints, Prometheus, and Kubernetes manifests. | `Python`, `Docker Compose`, `Prometheus`, `Kubernetes` |
+| [**Webscrapping**](https://github.com/higorvitorpadilha/Webscrapping) | End-to-end automated web extraction pipeline ingesting 1,000+ structured records into SQLite and CSV with summary analytics. | `Python`, `SQLite`, `CSV`, `Data Analytics` |
+| [**e-Teste-de-Integra-o-com-Login**](https://github.com/higorvitorpadilha/e-Teste-de-Integra-o-com-Login) | Authentication service architecture paired with a dedicated automated integration test suite validating login flows end-to-end. | `C#`, `.NET`, `Integration Testing` |
+| [**BioSyncflutter**](https://github.com/higorvitorpadilha/BioSyncflutter) | Cross-platform sustainability application with Firebase integration for mapping recycling drop-off points and collection workflows. | `Flutter`, `Dart`, `Firebase` |
+| [**bio-sync-3-ciclo**](https://github.com/higorvitorpadilha/bio-sync-3-ciclo) | Interdisciplinary FATEC Matão platform connecting recyclable waste donors with local collectors to streamline urban logistics. | `JavaScript`, `Web Architecture` |
 
 ---
 
-### 🔹 Job Application Bot
-Automação para envio de candidaturas utilizando Python e integração de APIs.
+### Connect
 
-🔗 Projeto:  
-https://github.com/higorvitorpadilha
-
----
-
-## 🎯 Objetivo
-
-🚀 Buscando oportunidade como:
-- Backend Júnior
-- DevOps Júnior
-- Estagiário em Desenvolvimento
-
----
-
-## 🤖 IA no Desenvolvimento
-
-Utilizo ferramentas como:
-- ChatGPT
-- Claude
-- Gemini
-- GitHub Copilot
-
-para:
-- acelerar desenvolvimento
-- melhorar produtividade
-- gerar soluções
-- automatizar tarefas
-
----
-
-## 📫 Contato
-
-<p align="left">
-  <a href="mailto:higorvitorpadilha@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-
-  <a href="https://www.linkedin.com/in/higor-padilha-41aaa4236/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  <em>⭐ Obrigado por visitar meu perfil!</em>
-</p>
+- **LinkedIn:** [linkedin.com/in/higor-padilha-41aaa4236](https://www.linkedin.com/in/higor-padilha-41aaa4236)
+- **Email:** [higorvitorpadilha@gmail.com](mailto:higorvitorpadilha@gmail.com)
