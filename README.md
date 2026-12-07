@@ -84,8 +84,10 @@ focus:
 ## `04 / GitHub Telemetry`
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=higorvitorpadilha&show_icons=true&hide_border=true&bg_color=0d1117&title_color=10e5a1&icon_color=38bdf8&text_color=e6edf3" alt="Higor GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=higorvitorpadilha&layout=compact&hide_border=true&bg_color=0d1117&title_color=10e5a1&text_color=e6edf3&langs_count=6" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=higorvitorpadilha&theme=github_dark" alt="Higor GitHub Profile Details" />
+  <br />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=higorvitorpadilha&theme=github_dark" alt="Higor GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=higorvitorpadilha&theme=github_dark" alt="Top Languages" />
   <br />
   <img src="https://streak-stats.demolab.com?user=higorvitorpadilha&hide_border=true&background=0d1117&stroke=1f2937&ring=10e5a1&fire=38bdf8&currStreakLabel=10e5a1&sideLabels=e6edf3&currStreakNum=f4f6f9&sideNums=f4f6f9&dates=97a3b6" alt="GitHub Streak" />
 </div>
