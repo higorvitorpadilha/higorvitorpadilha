@@ -1,61 +1,97 @@
-# Higor Padilha
+<div align="center">
 
-**Backend, Data Engineering & Applied AI** · Matão, SP — Brazil
+<!-- Animated Header Banner -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080a0f,50:0f292e,100:080a0f&height=190&section=header&text=Higor%20Padilha&fontSize=46&fontColor=f4f6f9&fontAlignY=38&desc=Backend%20%C2%B7%20Data%20Engineering%20%C2%B7%20Applied%20AI&descSize=16&descAlignY=62&descColor=10e5a1&animation=fadeIn" alt="Higor Padilha Header" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/higor-padilha-41aaa4236)
-[![Email](https://img.shields.io/badge/Email-higorvitorpadilha%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:higorvitorpadilha@gmail.com)
+<!-- Dynamic Typing Subtitle -->
+<a href="https://higor-padilha-portfolio.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Backend+Architecture+%C2%B7+Python+%C2%B7+Java+%C2%B7+C%23%2F.NET+%C2%B7+TypeScript;Data+Engineering+%C2%B7+ETL+Pipelines+%C2%B7+Databricks+Lakehouse;Cloud+%26+DevOps+%C2%B7+Docker+%C2%B7+Kubernetes+%C2%B7+AWS+%26+Azure;Applied+GenAI+%C2%B7+LLMs+%26+RAG+Workflows" alt="Typing SVG" />
+</a>
+
+<br />
+
+<!-- Primary Action Badges -->
+<a href="https://higor-padilha-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio_Live-080a0f?style=for-the-badge&logo=vercel&logoColor=10e5a1" alt="Live Portfolio" />
+</a>
+<a href="https://www.linkedin.com/in/higor-padilha-41aaa4236">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:higorvitorpadilha@gmail.com">
+  <img src="https://img.shields.io/badge/Email-10151c?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=higorvitorpadilha&label=Profile%20Views&color=10e5a1&style=for-the-badge" alt="Profile Views" />
+
+</div>
+
+<br />
+
+## `01 / About`
+
+Software Engineer based in **Matão, SP — Brazil** (**FATEC Matão**), focused on building **resilient backend systems**, **automated data pipelines**, and **cloud-native infrastructure**.
+
+```yaml
+focus:
+  - Backend Architecture: Layered REST APIs, predictable contracts & automated integration tests
+  - Data Engineering:     Resilient ETL ingestion, SQL modeling & Databricks Lakehouse workflows
+  - Cloud & DevOps:       Docker, Kubernetes, Prometheus observability & AWS/Azure CI/CD
+  - Applied GenAI:        LLM integration & Retrieval-Augmented Generation (RAG)
+```
+
+- 🌐 **Interactive Portfolio:** [higor-padilha-portfolio.vercel.app](https://higor-padilha-portfolio.vercel.app/)
+- 📫 **Direct Contact:** [higorvitorpadilha@gmail.com](mailto:higorvitorpadilha@gmail.com)
 
 ---
 
-### Engineering Focus
+## `02 / Core Stack`
 
-- **Backend Architecture:** Designing clean, layered REST APIs with predictable contracts, validation, and automated integration tests.
-- **Data Engineering & ETL:** Building resilient ingestion, transformation, and analytics pipelines backed by relational databases and Lakehouse workflows.
-- **Cloud, Containers & CI/CD:** Containerizing services with Docker and automating build/deploy workflows on AWS and Azure via GitHub Actions.
-- **Applied GenAI:** Integrating LLMs and Retrieval-Augmented Generation (RAG) patterns into developer and business workflows.
-
----
-
-### Core Stack
+<div align="center">
 
 **Languages & Frameworks**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+<br />
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,java,spring,cs,dotnet,nodejs,ts,react,flutter&theme=dark" alt="Languages and Frameworks" />
+</a>
+
+<br /><br />
 
 **Data, Cloud & DevOps**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks_(Spark%2FLakehouse)-FF3621?style=flat-square&logo=databricks&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions_(CI%2FCD)-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![GenAI / LLMs / RAG](https://img.shields.io/badge/GenAI_%7C_LLMs_%7C_RAG-412991?style=flat-square&logo=openai&logoColor=white)
+<br />
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,docker,kubernetes,prometheus,githubactions,aws,azure,firebase&theme=dark" alt="Data, Cloud and DevOps" />
+</a>
+
+<br />
+<sub>Also working with <b>Pandas</b>, <b>Databricks (Spark / Lakehouse)</b>, and <b>GenAI / LLMs / RAG</b></sub>
+
+</div>
 
 ---
 
-### Featured Projects
+## `03 / Featured Systems`
 
-| Project | Architectural Summary | Stack |
+| Project | Architecture & Engineering Focus | Core Stack |
 | :--- | :--- | :--- |
-| [**Projeto-CI-CD**](https://github.com/higorvitorpadilha/Projeto-CI-CD) | Automated container build and zero-downtime deployment pipeline to AWS ECS/ECR with backend services and React frontend. | `GitHub Actions`, `Docker`, `AWS ECS/ECR`, `Node.js`, `React` |
-| [**Dashoboard-Docker**](https://github.com/higorvitorpadilha/Dashoboard-Docker) | Containerized observability and service monitoring stack integrating Python metrics endpoints, Prometheus, and Kubernetes manifests. | `Python`, `Docker Compose`, `Prometheus`, `Kubernetes` |
-| [**Webscrapping**](https://github.com/higorvitorpadilha/Webscrapping) | End-to-end automated web extraction pipeline ingesting 1,000+ structured records into SQLite and CSV with summary analytics. | `Python`, `SQLite`, `CSV`, `Data Analytics` |
-| [**e-Teste-de-Integra-o-com-Login**](https://github.com/higorvitorpadilha/e-Teste-de-Integra-o-com-Login) | Authentication service architecture paired with a dedicated automated integration test suite validating login flows end-to-end. | `C#`, `.NET`, `Integration Testing` |
-| [**BioSyncflutter**](https://github.com/higorvitorpadilha/BioSyncflutter) | Cross-platform sustainability application with Firebase integration for mapping recycling drop-off points and collection workflows. | `Flutter`, `Dart`, `Firebase` |
-| [**bio-sync-3-ciclo**](https://github.com/higorvitorpadilha/bio-sync-3-ciclo) | Interdisciplinary FATEC Matão platform connecting recyclable waste donors with local collectors to streamline urban logistics. | `JavaScript`, `Web Architecture` |
+| [**Projeto-CI-CD**](https://github.com/higorvitorpadilha/Projeto-CI-CD) | Automated container build and zero-downtime deployment pipeline to **AWS ECS/ECR** via GitHub Actions. | `GitHub Actions` `Docker` `AWS ECS/ECR` `Node.js` `React` |
+| [**Dashoboard-Docker**](https://github.com/higorvitorpadilha/Dashoboard-Docker) | Containerized observability stack exposing Python runtime telemetry to **Prometheus** with **Kubernetes** manifests. | `Python` `Flask` `Docker` `Prometheus` `Kubernetes` |
+| [**Webscrapping**](https://github.com/higorvitorpadilha/Webscrapping) | Modular ETL extraction pipeline ingesting **1,000+ structured records** into SQLite & CSV with automated analytics. | `Python` `Pandas` `SQLite` `CSV` `ETL` |
+| [**e-Teste-de-Integra-o-com-Login**](https://github.com/higorvitorpadilha/e-Teste-de-Integra-o-com-Login) | Authentication service architecture paired with an end-to-end automated integration test suite. | `C#` `.NET` `Integration Testing` |
+| [**BioSyncflutter**](https://github.com/higorvitorpadilha/BioSyncflutter) | Cross-platform sustainability mobile client integrated with Firebase for mapping recycling drop-off points. | `Flutter` `Dart` `Firebase` |
+| [**bio-sync-3-ciclo**](https://github.com/higorvitorpadilha/bio-sync-3-ciclo) | Interdisciplinary FATEC Matão platform connecting recyclable donors with local collectors ([Live](https://biosync-32e95.firebaseapp.com/)). | `React` `Firebase` `Web Architecture` |
 
 ---
 
-### Connect
+## `04 / GitHub Telemetry`
 
-- **LinkedIn:** [linkedin.com/in/higor-padilha-41aaa4236](https://www.linkedin.com/in/higor-padilha-41aaa4236)
-- **Email:** [higorvitorpadilha@gmail.com](mailto:higorvitorpadilha@gmail.com)
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=higorvitorpadilha&show_icons=true&hide_border=true&bg_color=0d1117&title_color=10e5a1&icon_color=38bdf8&text_color=e6edf3" alt="Higor GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=higorvitorpadilha&layout=compact&hide_border=true&bg_color=0d1117&title_color=10e5a1&text_color=e6edf3&langs_count=6" alt="Top Languages" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=higorvitorpadilha&hide_border=true&background=0d1117&stroke=1f2937&ring=10e5a1&fire=38bdf8&currStreakLabel=10e5a1&sideLabels=e6edf3&currStreakNum=f4f6f9&sideNums=f4f6f9&dates=97a3b6" alt="GitHub Streak" />
+</div>
+
+<br />
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080a0f,50:0f292e,100:080a0f&height=90&section=footer" alt="Footer Wave" />
+</div>
