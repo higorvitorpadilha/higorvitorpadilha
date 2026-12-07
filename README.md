@@ -11,14 +11,15 @@
 <br />
 
 <!-- Primary Action Badges -->
+<!-- Primary Action Badges -->
 <a href="https://higor-padilha-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio_Live-080a0f?style=for-the-badge&logo=vercel&logoColor=10e5a1" alt="Live Portfolio" />
+  <img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
 </a>
 <a href="https://www.linkedin.com/in/higor-padilha-41aaa4236">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:higorvitorpadilha@gmail.com">
-  <img src="https://img.shields.io/badge/Email-10151c?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 <img src="https://komarev.com/ghpvc/?username=higorvitorpadilha&label=Profile%20Views&color=10e5a1&style=for-the-badge" alt="Profile Views" />
 
